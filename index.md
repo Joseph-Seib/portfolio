@@ -5,6 +5,4 @@ title: Home
 
 ## About me
 
-[A sentence or two about what you study and what you like working on.] [One more
-sentence about what you are looking for: an internship, a research group, a team
-to build things with.]
+I amn a current sophomore mechanical engineering student who is currently working on designs, simulations, and mathematical models using Ansys and Solidworks. I am currently looking for mechanical engineering interships or mechanical engineering related research teams for the summer of 2027.
