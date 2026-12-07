@@ -21,7 +21,7 @@ Here are my handwritten calculations for refrigerant R-1234yf:
 R-1234yf State Data Table:
 
 Comparing R-134a with R-1234yf:
-![Comparison Table]({{ '/assets/images/final_comp_table.jpg' | relative_url }})
+![Comparison Table]({{ '/assets/images/actual_comp_table.jpg' | relative_url }})
 
 
 
