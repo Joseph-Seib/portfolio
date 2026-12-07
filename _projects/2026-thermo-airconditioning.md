@@ -19,13 +19,13 @@ Here are my handwritten calculations for refrigerant R-1234yf:
 ![Handwritten Calculations for the Problem]({{ '/assets/images/Thermo_work_here.jpg' | relative_url }})
 
 R-1234yf State Data Table:
+![R-1234yf Data Table]({{ '/assets/images/refrig_data.jpg' | relative_url }})
 
 Comparing R-134a with R-1234yf:
 ![Comparison Table]({{ '/assets/images/actual_comp_table.jpg' | relative_url }})
 
 
 
-# ![all handwritten calculations for the problem](/assets/images/Thermo_work_here.jpg)
 
 
 
