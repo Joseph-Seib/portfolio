@@ -1,12 +1,12 @@
 ---
 layout: project
-title: Analysis of Functions
+title: Car Air Conditioning Change from Refrigerant R-134a to R-1234yf
 description: Class project with Thermodynamic Analysis
 technologies:
   - Excel
 featured: false   # change to true to always show this project on your home page
 image: /assets/images/Thermo_coverpic.jpg
-imagealt: 
+imagealt: Pressure-Enthalpy Diagram for Refrigerant Cycle
 ---
 
 > 📄 **Example page.** Replace all of it with your own project. The Latin text below is
