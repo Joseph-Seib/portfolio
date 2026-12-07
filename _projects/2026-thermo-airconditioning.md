@@ -16,7 +16,7 @@ Here are the requirements, description, my assumptions, and data for refrigerant
 ![Requirements, descriptions, assumptions, data]({{ '/assets/images/thermo_givens.jpg' | relative_url }})
 
 Here are my handwritten calculations for refrigerant R-1234yf:
-![Handwritten Calculations for the Problem]({{ '/assets/images/Thermo_work_here.jpg' | relative_url }})
+![Handwritten Calculations for the Problem]({{ '/assets/images/My_Analysis.jpg' | relative_url }})
 
 R-1234yf State Data Table:
 ![R-1234yf Data Table]({{ '/assets/images/refrig_data.jpg' | relative_url }})
