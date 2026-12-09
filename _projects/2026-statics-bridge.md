@@ -34,7 +34,7 @@ kN total vertical load.
 • Include the self-weight of the truss members in your final design verification
 
 **Here is my initial design sketch:**
-![Requirements, descriptions, assumptions, data]({{ '/assets/images/og_ske.jpg' | relative_url }})
+![Requirements, descriptions, assumptions, data]({{ '/assets/images/123.jpg' | relative_url }})
 
 
 It is important to note that I assumed all beams will have the exact same cross section in the truss design. especially for assembly purposes.
