@@ -28,3 +28,7 @@ kN total vertical load.
 • The loading must be transferred symmetrically to the two longitudinal trusses.
 • Include the self-weight of the truss members in your final design verification
 
+Here is my initial design sketch:
+![Requirements, descriptions, assumptions, data]({{ '/assets/images/unnamed (1).jpg' | relative_url }})
+
+It is important to note that I assumed all beams will have the exact same cross section in the truss design. especially for assembly purposes.
