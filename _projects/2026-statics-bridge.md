@@ -4,8 +4,13 @@ title: City of Ithaca Bridge Design
 description: Designed a pedestrian walking bridge over a gorge
 technologies:
   - Excel
+  - Statics
+  - Mechanics of Materials
+  - Optimization
+  - Iteration
+
 featured: false   # change to true to always show this project on your home page
-image: /assets/images/spaceship-design.jpg
+image: /assets/images/stat_cp.jpg
 imagealt: Illustration of a boxy, faceted spacecraft with glowing blue thrusters and portholes, drifting past two moons
 ---
 
