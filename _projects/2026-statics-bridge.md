@@ -10,7 +10,7 @@ technologies:
   - Iteration
 
 featured: false   # change to true to always show this project on your home page
-image: /assets/images/stat_cp.jpg
+image: /assets/images/cov.jpg
 imagealt: Illustration of a boxy, faceted spacecraft with glowing blue thrusters and portholes, drifting past two moons
 ---
 
@@ -34,7 +34,7 @@ kN total vertical load.
 • Include the self-weight of the truss members in your final design verification
 
 **Here is my initial design sketch:**
-![Requirements, descriptions, assumptions, data]({{ '/assets/images/unnamed (1).jpg' | relative_url }})
+![Requirements, descriptions, assumptions, data]({{ '/assets/images/og_ske.jpg' | relative_url }})
 
 
 It is important to note that I assumed all beams will have the exact same cross section in the truss design. especially for assembly purposes.
