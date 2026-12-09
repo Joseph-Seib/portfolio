@@ -35,3 +35,4 @@ In the compressor, the mass flow increased by more than the inlet volumetric flo
 The expansion valve has a 33.6% in mass flow as well.
 The conndenser is rather unchanged in terms of heat rejection, as it only increased by 2.3%
 As a result, the air conditioning unit with the new refrigerant (R-1234yf) has a lower coefficient of performance and requires a larger mass flow rate and volumetric flow rate to maintain the same evaporator cooling capacity and evaporatore temperature.
+With that said, my redesign using R-1234yf is a much better choice than the original which used R-134a. Yes, there is a -9.4% toll on the performance, but that comes with a Global Warminjg Potential that is 357.5 times lower than the original design. Therefore, R-1234yf is a much butter option as it is hundreds of times more environmentally friendly.
