@@ -32,3 +32,11 @@ Here is my initial design sketch:
 ![Requirements, descriptions, assumptions, data]({{ '/assets/images/unnamed (1).jpg' | relative_url }})
 
 It is important to note that I assumed all beams will have the exact same cross section in the truss design. especially for assembly purposes.
+
+FBD for entire structure and handwritten calcs. for the reaction forces of the pin and roller connecting the bridge to the sides of the gorge:
+![Requirements, descriptions, assumptions, data]({{ '/assets/images/real_FBD.jpg' | relative_url }})
+
+All handwritten internal load calculations of members:
+![Requirements, descriptions, assumptions, data]({{ '/assets/images/internal_loads.jpg' | relative_url }})
+
+
